@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "api_version_label": "main",
+  "api_aliases": [],
+  "api": {
+    "package_version": "3.0.3",
+    "revision": "66936716fef676fbc93fc75f801932819d675926",
+    "generated_at": "2026-12-29T13:03:06+00:00"
+  },
+  "docs": null,
+  "extractor_version": "0.0.1",
+  "generated_by": "tools/knowledge_indexing"
+}
